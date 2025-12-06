@@ -1,0 +1,28 @@
+# Node (React app)
+node_modules/
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+
+# Java / Maven (Spring Boot)
+target/
+*.log
+*.class
+*.jar
+*.war
+*.iml
+
+# VS Code
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.*
+application.properties
+application.yml
+email-writer-sb/src/main/resources/application.properties
+email-writer-sb/src/main/resources/application.yml

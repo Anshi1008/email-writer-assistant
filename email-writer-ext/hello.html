@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Email Writer Assistant</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 12px;
+        width: 380px;
+        box-sizing: border-box;
+      }
+
+      h1 {
+        font-size: 18px;
+        margin-bottom: 8px;
+      }
+
+      textarea {
+        width: 100%;
+        box-sizing: border-box;
+        min-height: 120px;
+        resize: vertical;
+      }
+
+      label {
+        font-size: 13px;
+        margin-top: 8px;
+        display: block;
+      }
+
+      select,
+      button {
+        width: 100%;
+        margin-top: 4px;
+        padding: 6px 8px;
+        box-sizing: border-box;
+        font-size: 13px;
+      }
+
+      button {
+        margin-top: 10px;
+        cursor: pointer;
+      }
+
+      #status {
+        font-size: 12px;
+        margin-top: 4px;
+        color: #666;
+      }
+
+      #output {
+        margin-top: 10px;
+        font-size: 13px;
+        white-space: pre-wrap;
+        border: 1px solid #ddd;
+        padding: 8px;
+        border-radius: 4px;
+        max-height: 200px;
+        overflow-y: auto;
+      }
+
+      #copy-btn {
+        margin-top: 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Email Writer Assistant</h1>
+
+    <label for="emailContent">Original Email / Context</label>
+    <textarea
+      id="emailContent"
+      placeholder="Paste the email content or context here..."
+    ></textarea>
+
+    <label for="mode">Action</label>
+    <select id="mode">
+      <option value="reply">Generate Reply</option>
+      <option value="summary">Summarize Email</option>
+      <option value="draft">Write New Draft</option>
+    </select>
+
+    <label for="tone">Tone (optional)</label>
+    <select id="tone">
+      <option value="">Default (polite &amp; professional)</option>
+      <option value="formal">Formal</option>
+      <option value="casual">Casual</option>
+      <option value="concise">Concise</option>
+      <option value="friendly">Friendly</option>
+    </select>
+
+    <button id="generateBtn">Generate</button>
+    <div id="status"></div>
+
+    <div id="output" style="display: none;"></div>
+    <button id="copy-btn" style="display: none;">Copy to clipboard</button>
+
+    <script src="popup.js" defer></script>
+  </body>
+</html>
